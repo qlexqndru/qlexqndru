@@ -1,38 +1,28 @@
-<a href="https://arq.md"><img src="https://arq.md/android-chrome-512x512.png" width="56" alt="ARQ" align="left"></a>
+<a href="https://arq.md"><img src="assets/header.svg" width="100%" alt="Alexandru Q. I run production Linux and build the products on it, from the server to the browser. Chișinău, Moldova."></a>
 
-**Alexandru Castravet**<br>
-Chișinău, Moldova
+<img src="assets/intro.svg" width="100%" alt="Five years hands-on. Everything I run is declared in Nix and deployed with CI gates and automatic rollback. I build with AI coding agents every day since 2023, and I build the checks around them: one agent builds, another attacks, and a change is proven on a test site before it reaches production.">
 
-<br clear="left">
+<img src="assets/label-now.svg" width="100%" alt="Now">
 
-## I run production Linux and build the products on it, from the server to the browser.
+<p>
+<a href="https://arq.md"><img src="assets/card-arq.svg" width="32%" alt="ARQ: my lab in Chișinău. arq.md"></a>
+<a href="https://otus.md"><img src="assets/card-otus.svg" width="32%" alt="Otus: cofounder, product and software. An early-stage platform that joins emergency and airspace signals into one scored picture for Moldova's state institutions. otus.md"></a>
+<a href="https://katana.md"><img src="assets/card-katana.svg" width="32%" alt="Katana: a record shop, live since November 2026. katana.md"></a>
+</p>
 
-Infrastructure and product engineer, five years hands-on. Everything I run is declared in Nix and deployed with CI gates and automatic rollback. I build with AI coding agents every day since 2023, and I build the checks around them: one agent builds, another attacks, and a change is proven on a test site before it reaches production.
+<img src="assets/label-path.svg" width="100%" alt="Path">
 
-### Now
+<img src="assets/path.svg" width="100%" alt="Endava 2020–2022, Elastic logging. Infrastructure contractor for a hosting company in Switzerland since 2023. Hands-on CTO of unde.io, a Moldovan ticketing platform, 2025–2026. Cofounder of Otus since October 2026. Katana live since November 2026.">
 
-- **[ARQ](https://arq.md)** · my lab. We shift what's possible.
-- **[Otus](https://otus.md)** · cofounder, product and software. An early-stage platform that joins emergency and airspace signals into one scored picture for Moldova's state institutions. I built and run otus.md and its 24/7 gatherer.
-- **[Katana](https://katana.md)** · a record shop, live since November 2026.
-- Infrastructure contractor for a hosting company in Switzerland, since 2023.
+<img src="assets/label-open.svg" width="100%" alt="Open source">
 
-### Before
+<p>
+<a href="https://github.com/qlexqndru/react-qr-scanner"><img src="assets/card-qr.svg" width="49%" alt="react-qr-scanner: QR and barcode scanning for React, used in a production CRM."></a>
+<a href="https://github.com/qlexqndru/zen-browser-flake"><img src="assets/card-zen.svg" width="49%" alt="zen-browser-flake: a Nix flake for Zen Browser."></a>
+</p>
 
-- **unde.io** · hands-on CTO of a Moldovan ticketing platform, 2025 – 2026.
-- **Endava** · Elastic logging, 2020 – 2022.
+<img src="assets/label-stack.svg" width="100%" alt="Stack">
 
-### Open source
+<img src="assets/stack.svg" width="100%" alt="Linux (NixOS, Debian), Nix flakes, Docker, k3s, GitHub Actions, Caddy, Cloudflare, PostgreSQL, Grafana, Loki, Prometheus, agenix, sops, Go, TypeScript, Rust, Python, Bash, Nix, SvelteKit, Next.js, Playwright, Vitest. Romanian and Russian native, English fluent.">
 
-- [react-qr-scanner](https://github.com/qlexqndru/react-qr-scanner) · QR and barcode scanning for React, used in a production CRM.
-- [zen-browser-flake](https://github.com/qlexqndru/zen-browser-flake) · a Nix flake for Zen Browser.
-
-### Stack
-
-Linux (NixOS, Debian) · Nix flakes · Docker · k3s · GitHub Actions · Caddy · Cloudflare · PostgreSQL · Grafana, Loki, Prometheus<br>
-Go · TypeScript · Rust · Python · Bash · SvelteKit · Next.js · Playwright
-
-Romanian and Russian native, English fluent.
-
----
-
-[x@arq.md](mailto:x@arq.md) · [arq.md](https://arq.md)
+<a href="mailto:x@arq.md"><img src="assets/contact.svg" width="100%" alt="Write to x@arq.md, or leave a note on arq.md."></a>
