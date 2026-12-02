@@ -1,50 +1,38 @@
-```
- ██████╗ ██╗     ███████╗██╗  ██╗ █████╗ ███╗   ██╗██████╗ ██████╗ ██╗   ██╗
-██╔═══██╗██║     ██╔════╝╚██╗██╔╝██╔══██╗████╗  ██║██╔══██╗██╔══██╗██║   ██║
-██║   ██║██║     █████╗   ╚███╔╝ ███████║██╔██╗ ██║██║  ██║██████╔╝██║   ██║
-██║▄▄ ██║██║     ██╔══╝   ██╔██╗ ██╔══██║██║╚██╗██║██║  ██║██╔══██╗██║   ██║
-╚██████╔╝███████╗███████╗██╔╝ ██╗██║  ██║██║ ╚████║██████╔╝██║  ██║╚██████╔╝
- ╚══▀▀═╝ ╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝
-```
+<a href="https://arq.md"><img src="https://arq.md/android-chrome-512x512.png" width="56" alt="ARQ" align="left"></a>
 
-```bash
-$ whoami
-> alexandru q
+**Alexandru Castravet**<br>
+Chișinău, Moldova
 
-$ cat /etc/stack
-> nix | rust | typescript | python
+<br clear="left">
 
-$ uptime
-> building things since 2020
+## I run production Linux and build the products on it, from the server to the browser.
 
-$ pwd
-> somewhere in europe
-```
+Infrastructure and product engineer, five years hands-on. Everything I run is declared in Nix and deployed with CI gates and automatic rollback. I build with AI coding agents every day since 2023, and I build the checks around them: one agent builds, another attacks, and a change is proven on a test site before it reaches production.
 
----
+### Now
 
-#### `$ ls -la ~/projects`
+- **[ARQ](https://arq.md)** · my lab. We shift what's possible.
+- **[Otus](https://otus.md)** · cofounder, product and software. An early-stage platform that joins emergency and airspace signals into one scored picture for Moldova's state institutions. I built and run otus.md and its 24/7 gatherer.
+- **[Katana](https://katana.md)** · a record shop, live since November 2026.
+- Infrastructure contractor for a hosting company in Switzerland, since 2023.
 
-```
-drwxr-xr-x  spacetime-delorean   # real-time voting app | next.js + rust + spacetimedb
-drwxr-xr-x  buzzbot              # ai chatbot with web search | python + langchain
-drwxr-xr-x  zen-browser-flake    # nix flake for zen browser
-drwxr-xr-x  claude-cli-flake     # nix flake for claude code
-drwxr-xr-x  react-qr-scanner     # qr scanning library for react
-```
+### Before
 
----
+- **unde.io** · hands-on CTO of a Moldovan ticketing platform, 2025 – 2026.
+- **Endava** · Elastic logging, 2020 – 2022.
 
-#### `$ cat ~/.stats`
+### Open source
 
-<p align="left">
-  <img height=160 src="https://github-readme-stats.vercel.app/api?username=qlexqndru&show_icons=true&hide_title=true&hide_border=true&theme=github_dark&bg_color=00000000&icon_color=888888&text_color=888888" />
-  <img height=160 src="https://github-readme-stats.vercel.app/api/top-langs/?username=qlexqndru&layout=compact&hide_title=true&hide_border=true&theme=github_dark&bg_color=00000000&text_color=888888" />
-</p>
+- [react-qr-scanner](https://github.com/qlexqndru/react-qr-scanner) · QR and barcode scanning for React, used in a production CRM.
+- [zen-browser-flake](https://github.com/qlexqndru/zen-browser-flake) · a Nix flake for Zen Browser.
+
+### Stack
+
+Linux (NixOS, Debian) · Nix flakes · Docker · k3s · GitHub Actions · Caddy · Cloudflare · PostgreSQL · Grafana, Loki, Prometheus<br>
+Go · TypeScript · Rust · Python · Bash · SvelteKit · Next.js · Playwright
+
+Romanian and Russian native, English fluent.
 
 ---
 
-```bash
-$ echo $CONTACT
-> alexqndru@xandru.co
-```
+[x@arq.md](mailto:x@arq.md) · [arq.md](https://arq.md)
