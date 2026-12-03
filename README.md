@@ -17,7 +17,6 @@
 <img src="assets/label-open.svg" width="100%" alt="Open source">
 
 <p>
-<a href="https://github.com/qlexqndru/react-qr-scanner"><img src="assets/card-qr.svg" width="49%" alt="react-qr-scanner: QR and barcode scanning for React, used in a production CRM."></a>
 <a href="https://github.com/qlexqndru/zen-browser-flake"><img src="assets/card-zen.svg" width="49%" alt="zen-browser-flake: a Nix flake for Zen Browser."></a>
 </p>
 
